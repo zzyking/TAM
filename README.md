@@ -17,6 +17,7 @@ pip install -r requirements.txt
 sudo apt-get update
 sudo apt-get install texlive-xetex
 ```
+If LaTeX is unavailable, TAM will automatically fall back to a matplotlib-based text renderer (installed via `requirements.txt`).
 
 ### Demo
 * A demo for qualitative results
@@ -109,4 +110,3 @@ This project is licensed under the MIT License.
     pages     = {48-58}
 }
 ```
-
